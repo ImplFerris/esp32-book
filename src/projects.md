@@ -13,6 +13,7 @@ Note: It will contain projects related to all ESP32 families. So may not be exac
 - [Solar Inverter](https://github.com/Orange-Murker/solar_inverter): Grid-Tie Solar Inverter with MPPT
 - [Paper train](https://github.com/vhdirk/papertrain): Displays NMBS train delays on an e-ink display, driven by an esp32
 - [Snake Game](https://jamesmcm.github.io/blog/beginner-rust-esp32-lcdsnake/): write a Snake game to run on an ESP32 development board with a connected OLED display and controlled with a joystick
+- [Rusty Game Console](https://github.com/Stormrize/rusty_game_console/): Game console for ESP32 built in Rust (no_std, Embassy, ILI9341) that runs WASM games from an SD card via wasmi with Wi-Fi multiplayer
 
 ## ESP32C3
 - [ha-vfd-dashboard](https://github.com/Orange-Murker/ha-vfd-dashboard/) A Home Assistant dashboard made using a vacuum fluorescent display
